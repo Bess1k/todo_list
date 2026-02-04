@@ -1,0 +1,118 @@
+/* Style général du body */
+body {
+	font-family: Arial, sans-serif;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	height: 100vh;
+	margin: 0;
+
+	background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+/* Conteneur principal */
+.container {
+	background: white;
+
+	padding: 35px;
+
+	border-radius: 15px;
+
+	box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+	width: 340px;
+
+	text-align: center;
+}
+
+
+/* Titre */
+h1 {
+	margin-bottom: 20px;
+	color: #333;
+}
+
+
+/* Champ texte */
+#task-input {
+	width: 65%;
+
+	padding: 10px;
+
+	border-radius: 8px;
+
+	border: 1px solid #ccc;
+
+	font-size: 14px;
+}
+
+
+/* Style général des boutons */
+button {
+	padding: 10px 14px;
+
+	border: none;
+
+	border-radius: 8px;
+
+	cursor: pointer;
+
+	color: white;
+
+	transition: 0.2s;
+}
+
+
+/* Bouton ajouter (vert) */
+#add-btn {
+	background-color: #4CAF50;
+	margin-left: 5px;
+}
+
+
+/* Bouton supprimer tout (rouge) */
+#clear-btn {
+	background-color: #f44336;
+	width: 100%;
+	margin-top: 10px;
+}
+
+
+/* Bouton supprimer (dans la liste) */
+#task-list button {
+	background-color: #ff9800;
+}
+
+
+/* Effet hover */
+button:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Liste */
+#task-list {
+	list-style: none;
+	padding: 0;
+	margin-top: 20px;
+}
+
+
+/* Une tâche */
+#task-list li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	background: #f2f2f2;
+
+	padding: 10px;
+
+	margin-bottom: 8px;
+
+	border-radius: 8px;
+}
